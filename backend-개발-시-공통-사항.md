@@ -447,7 +447,7 @@ JPA를 사용하기 때문에 java code로 만든 Entity 클래스들을 자동�
 <details>
 <summary>백엔드 프로젝트 구조</summary>
 <div markdown="1">   
-### 백엔드 프로젝트 구조
+
     
     
 이건 참고하시라고 적었어요!
@@ -475,15 +475,15 @@ JPA를 사용하기 때문에 java code로 만든 Entity 클래스들을 자동�
         
  백엔드로 요청시,
         
-    여러 Filter → SecurityFilterChain → Controller → Service → Respository → 쿼리실행 → 데이터를 가져와 retrun 이후 역순으로 Controller까지 올라가서 프론트에 응답합니다
+    여러 Filter → SecurityFilterChain → Controller → Service → Respository → 쿼리실행 → 데이터를 가져와 retrun 이후 역순으로 Controller까지 올라가서 프론트에 응답합니다  
         
-Repository : 쿼리로 entity를 가져옴
-Service : entity를 dto타입으로 매핑시켜 컨트롤러로 return 
-Controller : dto데이터를 프론트엔드에 JSON으로 응답 
+Repository : 쿼리로 entity를 가져옴  
+Service : entity를 dto타입으로 매핑시켜 컨트롤러로 return   
+Controller : dto데이터를 프론트엔드에 JSON으로 응답   
         
-- resources랑 webapp은 정적파일이랑 프론트엔드 관련 파일을 놓는 곳인데 따로 사용하지는 않습니다.
-- test폴더는 제가 Junit으로 테스트하는 폴더입니다
-- tartget/generated-sources/java 는 동적쿼리를 사용하기 위해 QueryDsl을 사용하는 공간입니다.
+- resources랑 webapp은 정적파일이랑 프론트엔드 관련 파일을 놓는 곳인데 따로 사용하지는 않습니다.  
+- test폴더는 제가 Junit으로 테스트하는 폴더입니다  
+- tartget/generated-sources/java 는 동적쿼리를 사용하기 위해 QueryDsl을 사용하는 공간입니다.  
     
 ⚠️ 안되시거나 문제가 있거나 궁금하신게 있다면 꼭 연락주세요! 제가 도움을 드리겠습니다😀
 </div>
