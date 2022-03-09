@@ -130,18 +130,115 @@ int main()
 ```
 [구글 홈페이지](http://www.google.com)  
 
-#### 동일 파일 내에서의 문단(헤더) 이동 링크  
+#### <동일 파일 내에서의 문단(헤더) 이동 링크>
 [설명어](문단의 주소)
 
-**문단의 주소 따는 방법**
+1. 헤더 <u>제목 문자열</u>을 복사하고 `(문단의 주소)`에 복사한다.
+2.  특수문자를 제거한다.
+3. 공백을 `-`로 변경한다.
+4. 대문자는 소문자로 변경한다.
+    ex) "#Markdown! 장점" > "markdown-장점"
+    ```[마크다운 문법을 그대로 보여주고 싶을때](#마크다운-문법을-그대로-보여주고-싶을-때)```
+    [마크다운 문법을 그대로 보여주고 싶을때](#마크다운-문법을-그대로-보여주고-싶을-때)
+  
+  ~~이건 공부좀 더 해봐야 할듯~~
 
-~~이건 공부 좀더 해봐야 할듯~~
 
 # 그림링크 삽입
-![image](이미지 주소)
-로컬 파일 경로도 가능하다.
-ㅁㄴㅇ
+![image](이미지 주소)  
+로컬 파일 경로도 가능하다.  
+  
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6b02ffcd-ed95-4e48-86d6-556c07f2ee93/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T082950Z&X-Amz-Expires=86400&X-Amz-Signature=974b0e9b333e9f5dc200ae2b57fb7826d70fe5c4b9a188a4ac2c9295a23dcc0c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
+~~원본에서 링크를 복사해야하는듯~~
+
+
+# 인용문
+`>`로 표현할 수 있다. `>>`두개 쓰면 중첩된 인용문. 중첩시킬땐 앞에 스페이스바 2번!
+```
+> 이건 인용문 이에요.
+  >>이건 인용문 속 인용문이에요
+```
+> 이건 인용문 이에요.
+  >>이건 인용문 속 인용문이에요
+
+
+# 리스트
+
+**unordered list**  
+```
+-순서가  
+  * 없는  
+    + 목록
+  * 순서가
+- 없어용
+```
+- 순서가
+  * 없는  
+    + 목록
+  * 순서가
+- 없어용
+
+**ordered list**  
+```
+1. 순서가  
+2. 있는
+  1. 목록
+    - 하나
+    - 둘
+  2. 목록
+    - 하나
+    - 둘
+ 3. 목록 
+ ```
+
+ 
+1. 순서가
+2. 있는  
+   1. 목록
+      - 하나
+      - 둘
+   2. 목록
+      - 하나
+      - 둘
+3. 목록   
+
+~~이것도 조금 헷갈린다 ㅠㅠ~~  
+  
+**check list**  
+```
+[] 체크 안됨  
+[x] 체크 됨
+```
+- [ ] 체크 안됨
+- [X] 체크 됨
+
+
+
+# 구분선
+`***`와`---`로 나타낼 수 있다.  
+```
+***
+---
+```
+***
+---
+
+
+# 테이블
+`|`와 `-`(3개 이상)의 조합으로 테이블을 만들 수 있다.  
+~~이건 사용하게 되면 찾아보기~~
+
+
+# 토글 리스트 (접기/펼치기)
+```
+<details>
+<summary>여기를 눌러주세요</summary>
+<div markdown="1">
+숨겨진 내용
+<div>
+</details>
+```
 
 
 <details>
@@ -153,4 +250,13 @@ int main()
 </div>
 </details>
 
-
+# 버튼
+링크 부분을 그냥 `#`으로 두면 페이지 맨위로 이동  
+```
+<a href="#" class="btn--success">Success Button</a>
+```
+<a href="#" class="btn--success">Success Button</a>
+```
+[Default Button](#){: .btn .btn--primary }
+```
+[Default Button](#){: .btn .btn--primary }
