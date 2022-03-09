@@ -124,8 +124,7 @@ int main()
 <http://www.google.com>
 
 
-#### 설명이 있는 링크
-[링크설명](링크주소)  
+#### 설명이 있는 링크 
 ```
 [구글 홈페이지](http://www.google.com)  
 ```
@@ -135,5 +134,5 @@ int main()
 [설명어](문단의 주소)
 
 **문단의 주소 따는 방법**
-![JAVA설치](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6b02ffcd-ed95-4e48-86d6-556c07f2ee93/Untitled.png)
+
 
