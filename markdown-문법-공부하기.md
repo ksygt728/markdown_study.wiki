@@ -115,7 +115,25 @@ int main()
 }
 ```
 
-스페이스바 4번으로도 표현가능.  
-```    이번주 주말에 뭐 먹지```  
-    이번주 주말에 뭐 먹지
+# 링크
+######링크만 있는 inline 링크  
+<링크 주소>  
+```
+<http://www.google.com>
+```
+<http://www.google.com>
+
+
+######설명이 있는 링크
+[링크설명](링크주소)  
+```
+[구글 홈페이지](http://www.google.com)  
+```
+[구글 홈페이지](http://www.google.com)  
+
+######동일 파일 내에서의 문단(헤더) 이동 링크  
+[설명어](문단의 주소)
+
+**문단의 주소 따는 방법**
+![JAVA설치](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6b02ffcd-ed95-4e48-86d6-556c07f2ee93/Untitled.png)
 
