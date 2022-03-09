@@ -218,7 +218,7 @@ JPA를 사용하기 때문에 java code로 만든 Entity 클래스들을 자동�
             
   - **[HOST][GUEST] 내 약속 보기 : 접견자 or 방문자의 승인된 약속만 가져옵니다.**  
             
-    🔗 요청 URL : [http://localhost:8119/](http://localhost:8119/getRequestedAppointment?ID=q1q1)[http://localhost:8119/getMyAppointment?ID=q1q1&tempRole=](http://localhost:8119/getMyAppointment?ID=q1q1&tempRole=asd)USER
+    🔗 요청 URL : [http://localhost:8119/](http://localhost:8119/getRequestedAppointment?ID=q1q1)[http://localhost:8119/getMyAppointment?ID=q1q1&tempRole=](http://localhost:8119/getMyAppointment?ID=q1q1&tempRole=asd)USER  
     e.g.         ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a7568c0c-4a83-4c72-bd90-846d944ab090/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T094348Z&X-Amz-Expires=86400&X-Amz-Signature=e8f59ab6fd1fbb2fc83d8cddfe929773120988885b9d89dae71730e7847df0b8&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)       
      (지금 security 건드리고 있어서 안될거에요....)
 
