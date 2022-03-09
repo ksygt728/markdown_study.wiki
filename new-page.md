@@ -2,6 +2,8 @@
 ## hi
 ### category1
 * 121
+1. 1번리스트
+2. 2번 리스트
 * fjf* asgag
 
 ### category2
