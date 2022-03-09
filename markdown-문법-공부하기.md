@@ -101,6 +101,18 @@ header는 직접 사용하면 link가 걸려서 생략
 
 
 # 코드 블록
-`이런게 \`인라인 코드 \`입니다.  
-`이런게 `인라인 코드` 입니다.  
+이런게 `인라인 코드` 입니다.  
+
+**코드블록**  
+\``` 3개 연속으로 쓰기  
+```
+#include <iostream>
+using namespace std;
+
+int main()
+{
+  cout << "Hello World !" << endl; // 안녕! 
+}
+```
+
 
