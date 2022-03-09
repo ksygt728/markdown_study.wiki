@@ -159,7 +159,7 @@ JPA를 사용하기 때문에 java code로 만든 Entity 클래스들을 자동�
 <details>
 <summary>Testcode 삽입</summary>
 <div markdown="1">   
-### Testcode 삽입
+
     
     
 1. 위에서 말씀드린대로 서버를 실행해주세요! [초기세팅 > 서버실행방법]
@@ -202,7 +202,7 @@ JPA를 사용하기 때문에 java code로 만든 Entity 클래스들을 자동�
 <details>
 <summary>api요청</summary>
 <div markdown="1">   
-### api 요청
+
     
     
 ⚠️먼저 서버를 실행시켜 주세요!
@@ -212,20 +212,20 @@ JPA를 사용하기 때문에 java code로 만든 Entity 클래스들을 자동�
         
   - **[HOST] 요청된 약속관리 :  접견자에게 요청된 약속을 모두 가져옵니다.**
             
-     🔗 요청 URL : [http://localhost:8119/getRequestedAppointment?ID=]()(아이디)
+     🔗 요청 URL : [http://localhost:8119/getRequestedAppointment?ID=]()(아이디)  
             
        e.g.            ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8f500bd0-a24c-4087-90dd-847e777bc26c/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T094315Z&X-Amz-Expires=86400&X-Amz-Signature=a194c1d5b351a0ced717113b7b12c99a49dcc58bf2affa890209254206411d78&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
             
-  - **[HOST][GUEST] 내 약속 보기 : 접견자 or 방문자의 승인된 약속만 가져옵니다.**
+  - **[HOST][GUEST] 내 약속 보기 : 접견자 or 방문자의 승인된 약속만 가져옵니다.**  
             
     🔗 요청 URL : [http://localhost:8119/](http://localhost:8119/getRequestedAppointment?ID=q1q1)[http://localhost:8119/getMyAppointment?ID=q1q1&tempRole=](http://localhost:8119/getMyAppointment?ID=q1q1&tempRole=asd)USER
     e.g.         ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a7568c0c-4a83-4c72-bd90-846d944ab090/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T094348Z&X-Amz-Expires=86400&X-Amz-Signature=e8f59ab6fd1fbb2fc83d8cddfe929773120988885b9d89dae71730e7847df0b8&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)       
      (지금 security 건드리고 있어서 안될거에요....)
 
-   - **[GUEST] 신청내역 확인하기 : 방문자의 약속결과를 가져옵니다 (승인,거절,대기)**
+   - **[GUEST] 신청내역 확인하기 : 방문자의 약속결과를 가져옵니다 (승인,거절,대기)**  
       🔗 요청 URL : [http://localhost:8119/getMyHistory?ID=](http://localhost:8119/getMyHistory?ID=q3q3)(아이디) ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/bfd2053c-38b8-48b5-b6bc-db69bd8ab8c4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T094424Z&X-Amz-Expires=86400&X-Amz-Signature=b7fec545c73ccd8d1fa734c333210686cfeaf4be66c316a2963d51393ed79a2b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
             
-   - **[GUEST] 도착 알림 보내기 : 방문자가 접견자에게 도착알림을 보냅니다.**
+   - **[GUEST] 도착 알림 보내기 : 방문자가 접견자에게 도착알림을 보냅니다.**  
      🔗 요청 URL : [http://localhost:8119/getMyHistory?appointmentID=(아이디)](http://localhost:8119/sendArrived?appointmentID=1)            ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1e250657-8559-4632-8f62-650ccdb5cacb/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T094403Z&X-Amz-Expires=86400&X-Amz-Signature=e1974890846d7c3f7b99c84e928f439cfef0de7ee09277dbb72e91d02de83685&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 도착알림보내기는 POST 방식이라 크롬으로 URL요청이 안됩니다. Postman을 사용하셔야 합니다.
         
