@@ -96,4 +96,4 @@ header는 직접 사용하면 link가 걸려서 생략
 ```
 <span style="color:yellow">노란 글씨입니다. </span>  
 ```
-<span style="color:yellow">노란 글씨입니다. </span>  
+<span style="color:yellow">노란 글씨입니다.</span>
