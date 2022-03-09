@@ -96,5 +96,11 @@ header는 직접 사용하면 link가 걸려서 생략
 ```
 <span style="color:yellow">노란 글씨입니다. </span>  
 ```
-<span style="color:yellow">노란 글씨입니다.</span>
-<span style="color:red">빨간색 글씨</span>
+<span style="color:yellow">노란 글씨입니다.</span>  
+이거 지금 막힌듯 ... ㅠㅠ  
+
+
+# 코드 블록
+`이런게 \`인라인 코드 \`입니다.  
+`이런게 `인라인 코드` 입니다.  
+
