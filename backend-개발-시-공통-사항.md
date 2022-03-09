@@ -103,7 +103,7 @@ MySQL 쓰고 있어요!
     
 Create Schema 클릭하셔서 만들어 주시면 됩니다.
     
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e9c748d2-37b7-433a-8917-399043445594/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T093526Z&X-Amz-Expires=86400&X-Amz-Signature=7d3cd9ef3ccc6f9635ced10a68fcea3b82dbd551206f25f3d4103a1e8ba23028&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e9c748d2-37b7-433a-8917-399043445594/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220309%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220309T093526Z&X-Amz-Expires=86400&X-Amz-Signature=7d3cd9ef3ccc6f9635ced10a68fcea3b82dbd551206f25f3d4103a1e8ba23028&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)  
 Workbench 를 사용안하시면 create database 이름; 이렇게 만드시면 됩니다!
 
 ⭐**이때 만드신 데이터베이스 파일명을 경로에 적게될거에요!**
