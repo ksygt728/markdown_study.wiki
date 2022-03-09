@@ -116,7 +116,7 @@ int main()
 ```
 
 # 링크
-######링크만 있는 inline 링크  
+###### 링크만 있는 inline 링크  
 <링크 주소>  
 ```
 <http://www.google.com>
